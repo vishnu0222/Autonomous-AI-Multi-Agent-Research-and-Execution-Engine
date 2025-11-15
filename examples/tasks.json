@@ -1,0 +1,12 @@
+[
+  {
+    "task": "Read the repository files, summarize the architecture, and recommend the next MVP milestone.",
+    "context_files": ["README.md", "app/orchestrator.py"],
+    "max_revision_rounds": 1
+  },
+  {
+    "task": "Inspect the API, persistence layer, and tools, then write a risk assessment focused on reliability and security.",
+    "context_files": ["app/main.py", "app/db.py", "app/tools.py"],
+    "max_revision_rounds": 1
+  }
+]
